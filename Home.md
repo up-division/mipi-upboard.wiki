@@ -6,6 +6,7 @@ The UP MIPI Camera Tool is integrate Intel IPU6 modules from Linux kernel mainli
 - [UPCR-MCP22P]
 
 ## BIOS Setting
+MIPI Camera Configuration is in CRB Setup menu, press "del" when power on then enter password: upassw0rd
 
 - [AR0234 (D3)](https://github.com/up-division/mipi-upboard/wiki/Ar0234-Settings)
 
