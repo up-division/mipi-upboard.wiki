@@ -1,9 +1,10 @@
 # Welcome to the UP MIPI Camera Tool Kit
-The UP MIPI Camera Tool is integrate Intel IPU6 modules from Linux kernel mainline and user space libraries to help camera vendors porting or users application integration supported cameras. 
+The UP MIPI Camera Tool is integrate Intel IPU6 modules from Linux kernel mainline and user space libraries to help camera vendors porting or users application integration.
+ 
 
 ## Camera Connection
-- [UPCR-D3-CRD]
-- [UPCR-MCP22P]
+- [UPCR-D3-CRD](https://up-shop.org/TC/mpattachment/file/download/id/557/)
+- [UPCR-MCP22P](https://up-shop.org/TC/mpattachment/file/download/id/564/)
 
 ## BIOS Setting
 MIPI Camera Configuration is in CRB Setup menu, press "del" when power on then enter password: upassw0rd
