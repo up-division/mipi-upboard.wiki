@@ -1,4 +1,4 @@
-# IMX708 BIOS Settings
+# IMX219 BIOS Settings
 * UP ADLN & ADLP:
 <pre>
 System Agent (SA) Configuration -> IPU Device (B0:D5:F0)                        [Enabled]
