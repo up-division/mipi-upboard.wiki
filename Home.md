@@ -11,6 +11,8 @@ MIPI Camera Configuration is in CRB Setup menu, press "del" when power on then e
 
 - [AR0234 (D3)](https://github.com/up-division/mipi-upboard/wiki/Ar0234-Settings)
 
+- [IMX219 (RPI Camera Module2)](https://github.com/up-division/mipi-upboard/wiki/Imx219_Settings)
+
 - [IMX477 (RPi HD Camera)](https://github.com/up-division/mipi-upboard/wiki/Imx477-Settings)
 
 - [IMX708 (RPi Camera Module 3)](https://github.com/up-division/mipi-upboard/wiki/Imx708_Settings)
