@@ -43,6 +43,9 @@ Go to demos folder
 
 ## Image Preview
 Go to demos\process folder
+./live-stream.sh [DeviceName] [Port] [ISYS Capture Channel] [Resolution] [Format] [Mode]
+[DeviceName]、[Port]、[ISYS Capture Channel] search by media-ctl -p
+[Mode]: picture、live、record, default=live
 - OV5647
 ```
 ./live_stream.sh 'ov5647 0-0036' 0 0 2592x1944 SBGGR10_1X10 live
