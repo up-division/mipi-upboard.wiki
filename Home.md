@@ -41,6 +41,21 @@ Go to demos folder
 ./isys-capture.sh 'imx708' 0 0 4608x2592 SRGGB10_1X10
 ```
 
+## Image Preview
+Go to demos\process folder
+- OV5647
+```
+./live_stream.sh 'ov5647 0-0036' 0 0 2592x1944 SBGGR10_1X10 live
+```
+- IMX219
+```
+./live_stream.sh 'imx219 5-0010' 0 0 1920x1080 SRGGB10_1X10 picture
+```
+- IMX708
+```
+./live_stream.sh 'imx708' 0 0 1536x864 SRGGB10_1X10 record
+```
+
 ## Gstreamer Preview
 Go to demos folder and run sensors scripts in each sensor folder 
 - AR0234 
