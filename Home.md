@@ -26,25 +26,10 @@ cd mipi-upboard/upmipi
 ./env_setup.sh
 ```
 
-## Image Capture
+## Image Capture/Preview or Record
 Go to demos folder
-- AR0234
-```
-./isys-capture.sh 'ar0234 0-0010' 0 0 1280x960 SGRBG10_1X10
-```
-- IMX477
-```
-./isys-capture.sh 'imx477 0-001a' 0 0 4056x3040 SRGGB12_1X12
-```
-- IMX708
-```
-./isys-capture.sh 'imx708' 0 0 4608x2592 SRGGB10_1X10
-```
 
-## Image Preview
-Go to demos\process folder
-
-./live-stream.sh [DeviceName] [Port] [ISYS Capture Channel] [Resolution] [Format] [Mode]
+./live_stream.sh [DeviceName] [Port] [ISYS Capture Channel] [Resolution] [Format] [Mode]
 
 [DeviceName]、[Port]、[ISYS Capture Channel] search by media-ctl -p
 
@@ -61,14 +46,6 @@ Go to demos\process folder
 ```
 ./live_stream.sh 'imx708' 0 0 1536x864 SRGGB10_1X10 record
 ```
-
-## Gstreamer Preview
-Go to demos folder and run sensors scripts in each sensor folder 
-- AR0234 
-```
-sudo ./ar0234.sh
-```
-
 
 ## GMSL BRING UP
 ```
