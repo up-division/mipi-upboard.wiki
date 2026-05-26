@@ -49,7 +49,7 @@ Go to demos/mipi folder
 ./live_stream.sh 'imx708' 0 0 1536x864 SRGGB10_1X10 record
 ```
 
-## GMSL BRING UP
+## GMSL Image Preview
 ```
 Turn on four different terminal than go to demos/gmsl folder
 ./live_stream.sh 4 32
