@@ -51,9 +51,11 @@ Go to demos/mipi folder
 
 ## <b> GMSL Image Preview </b>
 #### <b> One Camera Stream by V4L2 --stdbuf--> Python </b> 
-Turn on four different terminal than go to demos/gmsl/OneCam/ folder
-`cd demos/gmsl/OneCam/`
-`./live_stream.sh <csi_port> <video_node>`
+Turn on four different terminal than go to `demos/gmsl/OneCam/` folder
+```
+cd demos/gmsl/OneCam/
+./live_stream.sh <csi_port> <video_node>
+```
 ```
 ./live_stream.sh 4 32
 ./live_stream.sh 4 33
@@ -61,9 +63,13 @@ Turn on four different terminal than go to demos/gmsl/OneCam/ folder
 ./live_stream.sh 4 35
 ```
 #### <b> Eight Cameras Stream by V4L2 --stdbuf--> Gstreamer </b>
-Turn on one terminal than go to demos/gmsl/EightCam/ folder
-`cd demos/gmsl/EightCam/`
-`./start_8cams.sh`
+Turn on one terminal than go to `demos/gmsl/EightCam/` folder
+
+```
+cd demos/gmsl/EightCam/
+./start_8cams.sh`
+```
+
 if you don't like default parameter
 ```
 CAMERA_PROFILE=topology \
