@@ -1,12 +1,12 @@
-# Welcome to the UP MIPI Camera Tool Kit
+# <b> Welcome to the UP MIPI Camera Tool Kit </b>
 The UP MIPI Camera Tool is integrate Intel IPU6 modules from Linux kernel mainline and user space libraries to help camera vendors porting or users application integration.
  
 
-## Camera Connection
+## <b> Camera Connection </b>
 - [UPCR-D3-CRD](https://up-shop.org/TC/mpattachment/file/download/id/557/)
 - [UPCR-MCP22P](https://up-shop.org/TC/mpattachment/file/download/id/564/)
 
-## BIOS Setting
+## <b> BIOS Setting </b>
 MIPI Camera Configuration is in CRB Setup menu, press "del" when power on then enter password: upassw0rd
 
 - [AR0234 (D3)](https://github.com/up-division/mipi-upboard/wiki/Ar0234-Settings)
@@ -21,14 +21,14 @@ MIPI Camera Configuration is in CRB Setup menu, press "del" when power on then e
 
 - [GMSL   (MAX96724f+MAX96717f+ISX031)](https://github.com/up-division/mipi-upboard/wiki/GMSL(MAX96724f-MAX96717f-ISX031)_Settings)
 
-## Software Installation
+## <b> Software Installation </b>
 ```
 git clone https://github.com/up-division/mipi-upboard.git
 cd mipi-upboard/upmipi
 ./env_setup.sh
 ```
 
-## Image Capture/Preview or Record
+## <b> Image Capture/Preview or Record </b>
 Go to demos/mipi folder
 
 ./live_stream.sh [DeviceName] [Port] [ISYS Capture Channel] [Resolution] [Format] [Mode]
@@ -49,8 +49,8 @@ Go to demos/mipi folder
 ./live_stream.sh 'imx708' 0 0 1536x864 SRGGB10_1X10 record
 ```
 
-## GMSL Image Preview
-#### One Camera Stream by V4L2 --stdbuf--> Python
+## <b> GMSL Image Preview </b>
+#### <b> One Camera Stream by V4L2 --stdbuf--> Python </b> 
 Turn on four different terminal than go to demos/gmsl/OneCam/ folder
 `cd demos/gmsl/OneCam/`
 `./live_stream.sh <csi_port> <video_node>`
@@ -60,7 +60,7 @@ Turn on four different terminal than go to demos/gmsl/OneCam/ folder
 ./live_stream.sh 4 34
 ./live_stream.sh 4 35
 ```
-#### Eight Cameras Stream by V4L2 --stdbuf--> Gstreamer
+#### <b> Eight Cameras Stream by V4L2 --stdbuf--> Gstreamer </b>
 Turn on one terminal than go to demos/gmsl/EightCam/ folder
 `cd demos/gmsl/EightCam/`
 `./start_8cams.sh`
