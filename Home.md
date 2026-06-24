@@ -51,7 +51,7 @@ Go to demos/mipi folder
 
 ## <b> GMSL Image Preview </b>
 #### <b> One Camera Stream by V4L2 --stdbuf--> Python </b> 
-Turn on four different terminal than go to `demos/gmsl/OneCam/` folder
+Turn on four different terminals and go to `demos/gmsl/OneCam/` folder
 ```
 cd demos/gmsl/OneCam/
 ./live_stream.sh <csi_port> <video_node>
