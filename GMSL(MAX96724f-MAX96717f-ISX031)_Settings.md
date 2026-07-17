@@ -67,6 +67,10 @@ Device                          0
 I2C Address                     27
 Device Type                     [Sensor]
 Flash Driver Selection          [Disabled]
+
+PCH-IO Congiguration -> SerialIO Congiguration
+I2C0-I2C5[Enabled]
+
 </pre>
 * UP MTL & ARL:
 <pre>
